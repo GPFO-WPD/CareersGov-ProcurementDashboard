@@ -1,33 +1,33 @@
 {
-  "processedThrough": "2026-11-28",
-  "processedAt": "2026-11-27T18:20:57+00:00",
+  "processedThrough": "2026-12-01",
+  "processedAt": "2026-11-30T21:34:51+00:00",
   "sourceUrl": "https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/main/data/job-listings.csv",
-  "sourceSha256": "c1be0e48ca3061984bca1bae0d7a667a535bcfdab32728f3c19a14884ffc07e6",
+  "sourceSha256": "e99b6cb3d55bfa1f937652714822e06f49684e98715fc08ca2ae5af031fa9c76",
   "sourceLastModified": "",
-  "sourceRows": 2171,
+  "sourceRows": 1951,
   "historySource": "upstream-replay",
   "coverageStart": "2026-02-09",
-  "coverageEnd": "2026-11-28",
+  "coverageEnd": "2026-12-01",
   "snapshotsUsed": 346,
   "snapshotsSkipped": 0,
   "runStats": {
     "snapshot": {
-      "new": 81,
-      "updated": 2090,
-      "relisted": 0,
-      "unlisted": 75,
+      "new": 105,
+      "updated": 1845,
+      "relisted": 1,
+      "unlisted": 326,
       "duplicateSkipped": 0
     },
     "classification": {
-      "procurement": 1429,
+      "procurement": 1436,
       "byBasis": {
-        "title": 369,
+        "title": 370,
         "field": 136,
-        "duty_phrase": 924
+        "duty_phrase": 930
       },
-      "sectorOther": 1143,
-      "careerBroad": 20294,
-      "experienceParsed": 6038
+      "sectorOther": 1147,
+      "careerBroad": 20375,
+      "experienceParsed": 6062
     }
   },
   "months": [
@@ -108,6 +108,14 @@
       "label": "Nov 2026",
       "start": "2026-11-01",
       "end": "2026-11-30",
+      "complete": true,
+      "note": ""
+    },
+    {
+      "key": "2026-12",
+      "label": "Dec 2026",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
       "complete": false,
       "note": "to date"
     }
@@ -524,6 +532,6 @@
       ]
     }
   ],
-  "procurementCount": 1429,
-  "currentlyListedCount": 101
+  "procurementCount": 1436,
+  "currentlyListedCount": 93
 }
