@@ -1,7 +1,7 @@
 {
-  "sha256": "36257cdd55de62a360a7b2d439f6e0516b772f0bc21ca85b0843dc6e540ccfbd",
-  "throughDate": "2026-12-03",
-  "sourceRows": 2048,
+  "sha256": "d87bfd2c6124e62e24654a36549247f8e1bbff28e2086d68c8270140df19751f",
+  "throughDate": "2026-12-05",
+  "sourceRows": 2105,
   "historySource": "upstream-replay",
   "snapshotsUsed": 346,
   "snapshotsSkipped": 0
