@@ -1,11 +1,11 @@
 {
   "metadata": {
     "processedThrough": "2026-12-23",
-    "processedAt": "2026-12-22T16:01:05+00:00",
+    "processedAt": "2026-12-23T15:55:24+00:00",
     "sourceUrl": "https://raw.githubusercontent.com/opengovsg/careersgovsg-jobs-data/main/data/job-listings.csv",
-    "sourceSha256": "72fc4c55135046ad84f8a738ab638aebce830db749d38fb584c70b7b320ca09a",
+    "sourceSha256": "9dc0495a5c5a15698920b690b44d1eba7d880df567bed9448d7bc6f3701783fe",
     "sourceLastModified": "",
-    "sourceRows": 2198,
+    "sourceRows": 2213,
     "historySource": "upstream-replay",
     "coverageStart": "2026-02-09",
     "coverageEnd": "2026-12-23",
@@ -13,22 +13,22 @@
     "snapshotsSkipped": 0,
     "runStats": {
       "snapshot": {
-        "new": 87,
-        "updated": 2107,
-        "relisted": 4,
-        "unlisted": 45,
+        "new": 59,
+        "updated": 2154,
+        "relisted": 0,
+        "unlisted": 44,
         "duplicateSkipped": 0
       },
       "classification": {
-        "procurement": 1538,
+        "procurement": 1540,
         "byBasis": {
-          "title": 398,
+          "title": 399,
           "field": 141,
-          "duty_phrase": 999
+          "duty_phrase": 1000
         },
-        "sectorOther": 1224,
-        "careerBroad": 21888,
-        "experienceParsed": 6354
+        "sectorOther": 1225,
+        "careerBroad": 21939,
+        "experienceParsed": 6362
       }
     },
     "months": [
@@ -533,10 +533,75 @@
         ]
       }
     ],
-    "procurementCount": 1538,
-    "currentlyListedCount": 101
+    "procurementCount": 1540,
+    "currentlyListedCount": 103
   },
   "jobs": [
+    {
+      "jobKey": "hrp|18318484|005056a3-d347-1fe1-bfd3-a8baba3402c7",
+      "agency": "Home Team Science and Technology Agency (HTX)",
+      "jobTitle": "Senior Procurement Specialist/ Procurement Specialist, Central Procurement Offic",
+      "url": "https://jobs.careers.gov.sg/jobs/hrp/18318484/005056a3-d347-1fe1-bfd3-a8baba3402c7",
+      "open": true,
+      "postingDate": "2026-12-23",
+      "closingDate": "2027-01-06",
+      "daysUntilClosing": 14,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstMonth": "2026-12",
+      "firstQuarter": "2026Q4",
+      "daysListed": 1,
+      "relistCount": 0,
+      "employmentType": "Permanent/Contract",
+      "contractType": "Permanent or contract",
+      "experienceMinYears": 0,
+      "experienceBand": "0 years",
+      "internship": false,
+      "matchBasis": "title",
+      "inTrend": true,
+      "trendMonth": "2026-12",
+      "trendQuarter": "2026Q4",
+      "keywords": [
+        "tender-rfq",
+        "contract-management",
+        "supplier-management",
+        "data-analytics"
+      ]
+    },
+    {
+      "jobKey": "hrp|18318197|005056a3-d347-1fe1-bfd2-80221a5fa2c7",
+      "agency": "Home Team Science and Technology Agency (HTX)",
+      "jobTitle": "Lead Engineer/ Engineer, Transmission & Transport, Mobile Core, xCDI",
+      "url": "https://jobs.careers.gov.sg/jobs/hrp/18318197/005056a3-d347-1fe1-bfd2-80221a5fa2c7",
+      "open": true,
+      "postingDate": "2026-12-23",
+      "closingDate": "2027-01-01",
+      "daysUntilClosing": 9,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstMonth": "2026-12",
+      "firstQuarter": "2026Q4",
+      "daysListed": 1,
+      "relistCount": 0,
+      "employmentType": "Permanent/Contract",
+      "contractType": "Permanent or contract",
+      "experienceMinYears": 3,
+      "experienceBand": "3–4 years",
+      "internship": false,
+      "matchBasis": "duty_phrase",
+      "inTrend": true,
+      "trendMonth": "2026-12",
+      "trendQuarter": "2026Q4",
+      "keywords": [
+        "tender-rfq",
+        "supplier-management",
+        "sustainability",
+        "audit-compliance",
+        "ict-technology",
+        "cips-certification",
+        "stakeholder-management"
+      ]
+    },
     {
       "jobKey": "hrp|18314459|005056a3-53e2-1fd1-bfaf-80c45e68f40e",
       "agency": "Land Transport Authority",
@@ -3388,35 +3453,6 @@
       "matchBasis": "duty_phrase",
       "inTrend": true,
       "trendMonth": "2026-11",
-      "trendQuarter": "2026Q4",
-      "keywords": [
-        "contract-management",
-        "audit-compliance"
-      ]
-    },
-    {
-      "jobKey": "hrp|17443619|005056a3-d347-1fe1-bd9a-e98a288d22c7",
-      "agency": "National Environment Agency",
-      "jobTitle": "Senior Executive/Executive (Compliance & Infra Branch)",
-      "url": "https://jobs.careers.gov.sg/jobs/hrp/17443619/005056a3-d347-1fe1-bd9a-e98a288d22c7",
-      "open": true,
-      "postingDate": "2026-11-20",
-      "closingDate": "2026-12-25",
-      "daysUntilClosing": 2,
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-23",
-      "firstMonth": "2026-12",
-      "firstQuarter": "2026Q4",
-      "daysListed": 12,
-      "relistCount": 0,
-      "employmentType": "Fixed Terms",
-      "contractType": "Fixed term",
-      "experienceMinYears": 3,
-      "experienceBand": "3–4 years",
-      "internship": false,
-      "matchBasis": "duty_phrase",
-      "inTrend": true,
-      "trendMonth": "2026-12",
       "trendQuarter": "2026Q4",
       "keywords": [
         "contract-management",
@@ -27921,6 +27957,37 @@
       ]
     },
     {
+      "jobKey": "hrp|17530080|005056a3-d347-1fe1-bfc8-a71ee1bbe2c7",
+      "agency": "National Environment Agency",
+      "jobTitle": "Manager/Executive Manager (Strategic Systems Planning Section)",
+      "url": "https://jobs.careers.gov.sg/jobs/hrp/17530080/005056a3-d347-1fe1-bfc8-a71ee1bbe2c7",
+      "open": true,
+      "postingDate": "2026-05-05",
+      "closingDate": "2027-01-06",
+      "daysUntilClosing": 14,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstMonth": "2026-12",
+      "firstQuarter": "2026Q4",
+      "daysListed": 1,
+      "relistCount": 0,
+      "employmentType": "Fixed Terms",
+      "contractType": "Fixed term",
+      "experienceMinYears": 1,
+      "experienceBand": "1–2 years",
+      "internship": false,
+      "matchBasis": "duty_phrase",
+      "inTrend": true,
+      "trendMonth": "2026-12",
+      "trendQuarter": "2026Q4",
+      "keywords": [
+        "tender-rfq",
+        "sustainability",
+        "audit-compliance",
+        "stakeholder-management"
+      ]
+    },
+    {
       "jobKey": "hrp|17530079|005056a3-53e2-1fd1-b0d1-9de96f69d40b",
       "agency": "National Environment Agency",
       "jobTitle": "Manager/Executive Manager (Resource Planning Section)",
@@ -46604,6 +46671,32 @@
       "keywords": []
     },
     {
+      "jobKey": "hrp|11783155|005056a3-53e2-1fd1-bfb5-782b9cb1b40e",
+      "agency": "MHA - Internal Security Department (ISD)",
+      "jobTitle": "Endpoints Support Specialist",
+      "url": "https://jobs.careers.gov.sg/jobs/hrp/11783155/005056a3-53e2-1fd1-bfb5-782b9cb1b40e",
+      "open": true,
+      "postingDate": "2025-07-10",
+      "closingDate": "2027-01-05",
+      "daysUntilClosing": 13,
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "firstMonth": "2026-12",
+      "firstQuarter": "2026Q4",
+      "daysListed": 1,
+      "relistCount": 0,
+      "employmentType": "Permanent",
+      "contractType": "Permanent",
+      "experienceMinYears": 0,
+      "experienceBand": "0 years",
+      "internship": false,
+      "matchBasis": "duty_phrase",
+      "inTrend": true,
+      "trendMonth": "2026-12",
+      "trendQuarter": "2026Q4",
+      "keywords": []
+    },
+    {
       "jobKey": "hrp|11783155|005056a3-d347-1fe0-beeb-98a10f588284",
       "agency": "MHA - Internal Security Department (ISD)",
       "jobTitle": "Endpoints Support Specialist",
@@ -46731,32 +46824,6 @@
       "inTrend": true,
       "trendMonth": "2026-07",
       "trendQuarter": "2026Q3",
-      "keywords": []
-    },
-    {
-      "jobKey": "hrp|11783155|005056a3-53e2-1fd1-bfb5-782b9cb1b40e",
-      "agency": "MHA - Internal Security Department (ISD)",
-      "jobTitle": "Endpoints Support Specialist",
-      "url": "https://jobs.careers.gov.sg/jobs/hrp/11783155/005056a3-53e2-1fd1-bfb5-782b9cb1b40e",
-      "open": true,
-      "postingDate": "2025-07-10",
-      "closingDate": "2027-01-05",
-      "daysUntilClosing": 13,
-      "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
-      "firstMonth": "2026-12",
-      "firstQuarter": "2026Q4",
-      "daysListed": 1,
-      "relistCount": 0,
-      "employmentType": "Permanent",
-      "contractType": "Permanent",
-      "experienceMinYears": 0,
-      "experienceBand": "0 years",
-      "internship": false,
-      "matchBasis": "duty_phrase",
-      "inTrend": true,
-      "trendMonth": "2026-12",
-      "trendQuarter": "2026Q4",
       "keywords": []
     },
     {
